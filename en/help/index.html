@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help and contact – Tetsubo</title>
+<link rel="icon" href="../../favicon.png">
+<style>
+:root {
+  color-scheme: dark;
+  --ground: #0A0B0E;
+  --surface: #14161B;
+  --ink: #F6F2E9;
+  --ink-muted: #A9A8A3;
+  --accent: #FF6B35;
+  --hair: #2A2D35;
+  --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--ground); color: var(--ink); }
+body { margin: 0; font: 1.0625rem/1.6 var(--body); }
+.skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--ground); padding: 0.5rem 1rem; }
+.skip:focus { left: 1rem; }
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--hair); }
+.brand { color: var(--ink); text-decoration: none; font-weight: 800; font-size: 1.25rem; }
+.brand span { color: var(--accent); }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 1rem 0 0; padding: 0; }
+a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 0.2em; }
+nav a { color: var(--ink-muted); text-decoration: none; }
+nav a:hover { color: var(--ink); }
+nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 2rem 0 1.5rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+p { margin: 0 0 0.75rem; overflow-wrap: anywhere; }
+.note { color: var(--ink-muted); border-left: 2px solid var(--accent); padding-left: 1rem; }
+footer { margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem; border-top: 1px solid var(--hair); color: var(--ink-muted); font-size: 0.9rem; }
+.cards { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.cards a { display: block; background: var(--surface); color: var(--ink); padding: 1rem 1.25rem; text-decoration: none; border-left: 2px solid var(--accent); }
+.cards a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header>
+<a class="brand" href="../">Tetsubo<span>.</span></a>
+<nav aria-label="Pages"><ul><li><a href="../privacy/">Privacy notice</a></li><li><a href="../terms/">Terms of use</a></li><li><a href="../legal-notice/">Legal notice</a></li><li><a href="../help/" aria-current="page">Help and contact</a></li></ul></nav>
+</header>
+<main id="inhalt">
+<h1>Help and contact</h1>
+<p class="note">This is a translation. The German version is binding. <a href="../../hilfe/" lang="de" hreflang="de">Read the German version</a></p>
+<section>
+<h2>Contact</h2>
+<p>Questions, bugs or suggestions about Tetsubo: write to <a href="mailto:ok.kamacik@gmail.com">ok.kamacik@gmail.com</a>. Say briefly which iPhone you use and what you were doing.</p>
+</section>
+<section>
+<h2>Delete account</h2>
+<p>In the app under Profile › Settings › Delete account. The account, your profile, your workouts, comments and friendships are removed from the server right away. If you signed in with Apple, you confirm this once with Apple, and the sign-in with Apple is revoked in the process.</p>
+<p>Without an account, everything is only on your iPhone. You delete it under Profile › Settings › Delete guest data or by removing the app.</p>
+</section>
+<section>
+<h2>Report and block</h2>
+<p>You report a comment through the three dots next to it, and an athlete on their profile through Report. You can also block them there: You then no longer see anything of each other. You undo a block in the settings.</p>
+</section>
+<section>
+<h2>Your data</h2>
+<p>What the app stores and which rights you have is in the privacy notice. You get access or correction on request to <a href="mailto:ok.kamacik@gmail.com">ok.kamacik@gmail.com</a>.</p>
+</section>
+</main>
+<footer>Tetsubo, the calisthenics app. The same texts are in the app under Settings. <a href="../../" lang="de">Deutsch</a></footer>
+</body>
+</html>
